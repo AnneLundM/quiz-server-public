@@ -7,7 +7,7 @@ const answerSchema = new Schema(
       type: Schema.Types.ObjectId,
       ref: "quiz",
       required: true,
-      index: false,
+      index: true,
     },
     user: {
       type: Schema.Types.ObjectId,
