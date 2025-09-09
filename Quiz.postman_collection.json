@@ -1,0 +1,236 @@
+{
+	"info": {
+		"_postman_id": "cda66fab-8791-4a37-9c2c-efecf2cab5f1",
+		"name": "Quiz",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "19586236",
+		"_collection_link": "https://winter-meadow-329802.postman.co/workspace/HjerteWeb~0603ec6e-9b75-4cba-ad92-d41d64715336/collection/19586236-cda66fab-8791-4a37-9c2c-efecf2cab5f1?action=share&source=collection_link&creator=19586236"
+	},
+	"item": [
+		{
+			"name": "Create Quiz",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"question\": \"Hvor er kantinen?\",\r\n  \"options\": [\"Valg 1\", \"Valg 2\", \"Valg 3\"],\r\n  \"correctAnswer\": \"Valg 2\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://quiz-tpjgk.ondigitalocean.app/quiz",
+					"protocol": "https",
+					"host": [
+						"quiz-tpjgk",
+						"ondigitalocean",
+						"app"
+					],
+					"path": [
+						"quiz"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create User",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{ \r\n    \"name\": \"Martin\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://quiz-tpjgk.ondigitalocean.app/user",
+					"protocol": "https",
+					"host": [
+						"quiz-tpjgk",
+						"ondigitalocean",
+						"app"
+					],
+					"path": [
+						"user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Users",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{ \r\n    \"name\": \"Anne\"\r\n}"
+				},
+				"url": {
+					"raw": "https://quiz-tpjgk.ondigitalocean.app/users",
+					"protocol": "https",
+					"host": [
+						"quiz-tpjgk",
+						"ondigitalocean",
+						"app"
+					],
+					"path": [
+						"users"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Quizzes",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{ \r\n    \"name\": \"Anne\"\r\n}"
+				},
+				"url": {
+					"raw": "https://quiz-tpjgk.ondigitalocean.app/quiz",
+					"protocol": "https",
+					"host": [
+						"quiz-tpjgk",
+						"ondigitalocean",
+						"app"
+					],
+					"path": [
+						"quiz"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Post Answer",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"optionId\": \"68b6bbbdbdc505969f25ff64\",\r\n  \"userId\": \"68b69fb8bdc505969f25ff2c\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://quiz-tpjgk.ondigitalocean.app/quiz/68b6bbbdbdc505969f25ff65/answer",
+					"protocol": "https",
+					"host": [
+						"quiz-tpjgk",
+						"ondigitalocean",
+						"app"
+					],
+					"path": [
+						"quiz",
+						"68b6bbbdbdc505969f25ff65",
+						"answer"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Userprogress",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGI5NjA3YTBiZDhiMGI5ZTc4MzQzZTYiLCJuYW1lIjoiQW5uZSIsImlhdCI6MTc1Njk5ODkxMSwiZXhwIjoxNzU3MDg1MzExfQ.wMurVd1N0VbRrUFT20Wg9qUZsNUP7X7esFOU_bcJcFc",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://quiz-tpjgk.ondigitalocean.app/quiz/progress/68b69fb8bdc505969f25ff2c",
+					"protocol": "https",
+					"host": [
+						"quiz-tpjgk",
+						"ondigitalocean",
+						"app"
+					],
+					"path": [
+						"quiz",
+						"progress",
+						"68b69fb8bdc505969f25ff2c"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Quiz by Id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://quiz-tpjgk.ondigitalocean.app/quiz/68b976e90bd8b0b9e78343f3",
+					"protocol": "https",
+					"host": [
+						"quiz-tpjgk",
+						"ondigitalocean",
+						"app"
+					],
+					"path": [
+						"quiz",
+						"68b976e90bd8b0b9e78343f3"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Anne\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://quiz-tpjgk.ondigitalocean.app/signin",
+					"protocol": "https",
+					"host": [
+						"quiz-tpjgk",
+						"ondigitalocean",
+						"app"
+					],
+					"path": [
+						"signin"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
